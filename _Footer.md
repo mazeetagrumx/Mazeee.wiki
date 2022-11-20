@@ -1,1 +1,1 @@
-Welcome in open your eyes for an amazing experience
+Welcome and open your eyes for an amazing experience
