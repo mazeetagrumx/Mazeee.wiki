@@ -1,1 +1,1 @@
-I have been working on music for the last 7 years I hope for improvements and to become an overall successful artists that is much appreciated and love
+#I have been working on music for the last 7 years I hope for improvements and to become an overall successful artists that is much appreciated and love 
